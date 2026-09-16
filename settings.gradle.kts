@@ -16,4 +16,5 @@ plugins {
 
 rootProject.name = "Resource-Zoom"
 
-listOf("common", "fabric", "forge", "neoforge").forEach(::include)
+listOf("common", "fabric", "neoforge").forEach(::include)
+//include("forge")

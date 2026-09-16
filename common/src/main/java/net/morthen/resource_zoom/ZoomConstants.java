@@ -1,20 +1,18 @@
 package net.morthen.resource_zoom;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.OptionInstance;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.Mth;
-import org.lwjgl.glfw.GLFW;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
 public class ZoomConstants {
     public static final String MOD_ID = "resource_zoom";
     public static final String MOD_NAME = "Resource Zoom";
 
     public static final KeyMapping.Category CATEGORY = new KeyMapping.Category(Identifier.fromNamespaceAndPath(MOD_ID, "controls"));
-    public static final KeyMapping ZOOM = new KeyMapping("key.resource_zoom.zoom", GLFW.GLFW_KEY_X, CATEGORY);
+    public static final KeyMapping ZOOM = new KeyMapping("key.resource_zoom.zoom", InputConstants.KEY_Y, CATEGORY);
 
     private static final Minecraft client = Minecraft.getInstance();
 
