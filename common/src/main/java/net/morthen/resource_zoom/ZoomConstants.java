@@ -5,7 +5,6 @@ import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.OptionInstance;
 import net.minecraft.resources.Identifier;
-import net.minecraft.util.Mth;
 
 public class ZoomConstants {
     public static final String MOD_ID = "resource_zoom";
@@ -52,6 +51,6 @@ public class ZoomConstants {
         if (amount > 0) currentLevel *= 1.1;
         else if (amount < 0) currentLevel *= 0.9;
 
-        currentLevel = Mth.clamp(currentLevel, 1, 50);
+        currentLevel = Math.clamp(currentLevel, 1, 50);
     }
 }
