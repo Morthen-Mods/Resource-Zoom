@@ -9,7 +9,6 @@ multiloader {
 
     // Forge reads the mixin configs from the jar manifest and the run arguments
     mixins = listOf(
-        "$modId.mixins.json",
-        "$modId.forge.mixins.json"
+        "$modId.mixins.json"
     )
 }
